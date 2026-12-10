@@ -21,7 +21,7 @@ def test_locked_out_user_shows_error(page: Page):
     # Arrange
     login_page = LoginPage(page)
 
-    # Act (Пробуем войти под заблокированным пользователем)
+    # Act 
     login_page.open_login_page()
     login_page.login("locked_out_user", "secret_sauce")
 
